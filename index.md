@@ -1,6 +1,6 @@
 # Alexander Twano
 
-![My Profile Picture temp](https://cdn.discordapp.com/attachments/634222410748395563/1489054244261859359/DSC06977.jpg?ex=69cf0555&is=69cdb3d5&hm=f2b7fa9e9dc94fc1b145a59f7308ab4e4a9218cbb19131855de79258eac9fa0b&.png)
+![My Profile Picture](https://avatars.githubusercontent.com/u/207247280?s=400&u=4ce0ac34801e7a67f35d1d0e1831ed7cfb12b15f&v=4)
 *A photo of me*
 
 ## About Me
@@ -21,9 +21,9 @@ I am passionate about **game development**.
 
 ### Quote & Checklist
 Honkai Checklist:
-- [x] Finish fixing Sparxie's build
-- [ ] Pull for Silver Wolf LV999
-- [ ] Save jades for Evanescia
+- [x]  Finish fixing Sparxie's build
+- [ ]  Pull for Silver Wolf LV999
+- [ ]  Save jades for Evanescia
 
 > Guiding you back to the waking world - Acheron, Honkai Star Rail
 

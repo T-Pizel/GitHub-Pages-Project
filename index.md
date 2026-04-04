@@ -1,7 +1,7 @@
 # Alexander Twano
 
+*Picture of me!*
 ![My Profile Picture](https://avatars.githubusercontent.com/u/207247280?s=400&u=4ce0ac34801e7a67f35d1d0e1831ed7cfb12b15f&v=4)
-*A photo of me*
 
 ## About Me
 Hello! My name is **Alexander Twano** but you can just call me **Alex**.
